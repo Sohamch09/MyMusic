@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+     <div class="player">
+        <h2 id="title">Song Title</h2>
+        <h3 id="artist">Artist Name</h3>
+        <img id="cover">
+        <audio id="audio"></audio>
+
+        <div class="controls">
+            <button id="prev"><i class="fa-solid fa-backward"></i></button>
+            <button id="play"><i class="fa-solid fa-play"></i></button>
+            <button id="next"><i class="fa-solid fa-forward"></i></button>
+        </div>
+
+        <div id="progress-container" >
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress" value="0" min="0" max="100" style="width:225px;">
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="volume-control">
+            <label></label>
+            <i class="fa-solid fa-volume-high"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="1" style="width:225px;">&nbsp;&nbsp;&nbsp;
+            <i class="fa-solid fa-volume-high"></i>
+        </div>
+
+        <div class="playlist">
+            <h4>Playlist:</h4>
+            <ul id="playlist"></ul>
+        </div>
+     </div>
+
+
+    <script src="https://kit.fontawesome.com/your-kit-code.js" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
